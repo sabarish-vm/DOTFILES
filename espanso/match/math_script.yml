@@ -1,0 +1,209 @@
+matches:
+  - label: mathematical script capital a
+    replace: "\U0001D49C"
+    trigger: ":mscrA:"
+    word: true
+  - label: bernoulli function (script capital b)
+    replace: "\u212C"
+    trigger: ":mscrB:"
+    word: true
+  - label: mathematical script capital c
+    replace: "\U0001D49E"
+    trigger: ":mscrC:"
+    word: true
+  - label: mathematical script capital d
+    replace: "\U0001D49F"
+    trigger: ":mscrD:"
+    word: true
+  - label: /scr e, script letter e
+    replace: "\u2130"
+    trigger: ":mscrE:"
+    word: true
+  - label: /scr f, script letter f
+    replace: "\u2131"
+    trigger: ":mscrF:"
+    word: true
+  - label: mathematical script capital g
+    replace: "\U0001D4A2"
+    trigger: ":mscrG:"
+    word: true
+  - label: hamiltonian (script capital h)
+    replace: "\u210B"
+    trigger: ":mscrH:"
+    word: true
+  - label: /scr i, script letter i
+    replace: "\u2110"
+    trigger: ":mscrI:"
+    word: true
+  - label: mathematical script capital j
+    replace: "\U0001D4A5"
+    trigger: ":mscrJ:"
+    word: true
+  - label: mathematical script capital k
+    replace: "\U0001D4A6"
+    trigger: ":mscrK:"
+    word: true
+  - label: lagrangian (script capital l)
+    replace: "\u2112"
+    trigger: ":mscrL:"
+    word: true
+  - label: physics m-matrix (script capital m)
+    replace: "\u2133"
+    trigger: ":mscrM:"
+    word: true
+  - label: mathematical script capital n
+    replace: "\U0001D4A9"
+    trigger: ":mscrN:"
+    word: true
+  - label: mathematical script capital o
+    replace: "\U0001D4AA"
+    trigger: ":mscrO:"
+    word: true
+  - label: mathematical script capital p
+    replace: "\U0001D4AB"
+    trigger: ":mscrP:"
+    word: true
+  - label: mathematical script capital q
+    replace: "\U0001D4AC"
+    trigger: ":mscrQ:"
+    word: true
+  - label: /scr r, script letter r
+    replace: "\u211B"
+    trigger: ":mscrR:"
+    word: true
+  - label: mathematical script capital s
+    replace: "\U0001D4AE"
+    trigger: ":mscrS:"
+    word: true
+  - label: mathematical script capital t
+    replace: "\U0001D4AF"
+    trigger: ":mscrT:"
+    word: true
+  - label: mathematical script capital u
+    replace: "\U0001D4B0"
+    trigger: ":mscrU:"
+    word: true
+  - label: mathematical script capital v
+    replace: "\U0001D4B1"
+    trigger: ":mscrV:"
+    word: true
+  - label: mathematical script capital w
+    replace: "\U0001D4B2"
+    trigger: ":mscrW:"
+    word: true
+  - label: mathematical script capital x
+    replace: "\U0001D4B3"
+    trigger: ":mscrX:"
+    word: true
+  - label: mathematical script capital y
+    replace: "\U0001D4B4"
+    trigger: ":mscrY:"
+    word: true
+  - label: mathematical script capital z
+    replace: "\U0001D4B5"
+    trigger: ":mscrZ:"
+    word: true
+  - label: mathematical script small a
+    replace: "\U0001D4B6"
+    trigger: ":mscra:"
+    word: true
+  - label: mathematical script small b
+    replace: "\U0001D4B7"
+    trigger: ":mscrb:"
+    word: true
+  - label: mathematical script small c
+    replace: "\U0001D4B8"
+    trigger: ":mscrc:"
+    word: true
+  - label: mathematical script small d
+    replace: "\U0001D4B9"
+    trigger: ":mscrd:"
+    word: true
+  - label: /scr e, script letter e
+    replace: "\u212F"
+    trigger: ":mscre:"
+    word: true
+  - label: mathematical script small f
+    replace: "\U0001D4BB"
+    trigger: ":mscrf:"
+    word: true
+  - label: /scr g, script letter g
+    replace: "\u210A"
+    trigger: ":mscrg:"
+    word: true
+  - label: mathematical script small h
+    replace: "\U0001D4BD"
+    trigger: ":mscrh:"
+    word: true
+  - label: mathematical script small i
+    replace: "\U0001D4BE"
+    trigger: ":mscri:"
+    word: true
+  - label: mathematical script small j
+    replace: "\U0001D4BF"
+    trigger: ":mscrj:"
+    word: true
+  - label: mathematical script small k
+    replace: "\U0001D4C0"
+    trigger: ":mscrk:"
+    word: true
+  - label: mathematical script small l
+    replace: "\U0001D4C1"
+    trigger: ":mscrl:"
+    word: true
+  - label: mathematical script small m
+    replace: "\U0001D4C2"
+    trigger: ":mscrm:"
+    word: true
+  - label: mathematical script small n
+    replace: "\U0001D4C3"
+    trigger: ":mscrn:"
+    word: true
+  - label: order of (script small o)
+    replace: "\u2134"
+    trigger: ":mscro:"
+    word: true
+  - label: mathematical script small p
+    replace: "\U0001D4C5"
+    trigger: ":mscrp:"
+    word: true
+  - label: mathematical script small q
+    replace: "\U0001D4C6"
+    trigger: ":mscrq:"
+    word: true
+  - label: mathematical script small r
+    replace: "\U0001D4C7"
+    trigger: ":mscrr:"
+    word: true
+  - label: mathematical script small s
+    replace: "\U0001D4C8"
+    trigger: ":mscrs:"
+    word: true
+  - label: mathematical script small t
+    replace: "\U0001D4C9"
+    trigger: ":mscrt:"
+    word: true
+  - label: mathematical script small u
+    replace: "\U0001D4CA"
+    trigger: ":mscru:"
+    word: true
+  - label: mathematical script small v
+    replace: "\U0001D4CB"
+    trigger: ":mscrv:"
+    word: true
+  - label: mathematical script small w
+    replace: "\U0001D4CC"
+    trigger: ":mscrw:"
+    word: true
+  - label: mathematical script small x
+    replace: "\U0001D4CD"
+    trigger: ":mscrx:"
+    word: true
+  - label: mathematical script small y
+    replace: "\U0001D4CE"
+    trigger: ":mscry:"
+    word: true
+  - label: mathematical script small z
+    replace: "\U0001D4CF"
+    trigger: ":mscrz:"
+    word: true

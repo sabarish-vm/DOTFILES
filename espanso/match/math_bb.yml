@@ -1,0 +1,269 @@
+matches:
+  - label: mathematical double-struck capital a
+    replace: "\U0001D538"
+    trigger: ":BbbA:"
+    word: true
+  - label: mathematical double-struck capital b
+    replace: "\U0001D539"
+    trigger: ":BbbB:"
+    word: true
+  - label: /bbb c, open face c
+    replace: "\u2102"
+    trigger: ":BbbC:"
+    word: true
+  - label: mathematical double-struck capital d
+    replace: "\U0001D53B"
+    trigger: ":BbbD:"
+    word: true
+  - label: mathematical double-struck capital e
+    replace: "\U0001D53C"
+    trigger: ":BbbE:"
+    word: true
+  - label: mathematical double-struck capital f
+    replace: "\U0001D53D"
+    trigger: ":BbbF:"
+    word: true
+  - label: mathematical double-struck capital g
+    replace: "\U0001D53E"
+    trigger: ":BbbG:"
+    word: true
+  - label: double-struck capital gamma
+    replace: "\u213E"
+    trigger: ":BbbGamma:"
+    word: true
+  - label: /bbb h, open face h
+    replace: "\u210D"
+    trigger: ":BbbH:"
+    word: true
+  - label: mathematical double-struck capital i
+    replace: "\U0001D540"
+    trigger: ":BbbI:"
+    word: true
+  - label: mathematical double-struck capital j
+    replace: "\U0001D541"
+    trigger: ":BbbJ:"
+    word: true
+  - label: mathematical double-struck capital k
+    replace: "\U0001D542"
+    trigger: ":BbbK:"
+    word: true
+  - label: mathematical double-struck capital l
+    replace: "\U0001D543"
+    trigger: ":BbbL:"
+    word: true
+  - label: mathematical double-struck capital m
+    replace: "\U0001D544"
+    trigger: ":BbbM:"
+    word: true
+  - label: /bbb n, open face n
+    replace: "\u2115"
+    trigger: ":BbbN:"
+    word: true
+  - label: mathematical double-struck capital o
+    replace: "\U0001D546"
+    trigger: ":BbbO:"
+    word: true
+  - label: /bbb p, open face p
+    replace: "\u2119"
+    trigger: ":BbbP:"
+    word: true
+  - label: double-struck capital pi
+    replace: "\u213F"
+    trigger: ":BbbPi:"
+    word: true
+  - label: /bbb q, open face q
+    replace: "\u211A"
+    trigger: ":BbbQ:"
+    word: true
+  - label: /bbb r, open face r
+    replace: "\u211D"
+    trigger: ":BbbR:"
+    word: true
+  - label: mathematical double-struck capital s
+    replace: "\U0001D54A"
+    trigger: ":BbbS:"
+    word: true
+  - label: mathematical double-struck capital t
+    replace: "\U0001D54B"
+    trigger: ":BbbT:"
+    word: true
+  - label: mathematical double-struck capital u
+    replace: "\U0001D54C"
+    trigger: ":BbbU:"
+    word: true
+  - label: mathematical double-struck capital v
+    replace: "\U0001D54D"
+    trigger: ":BbbV:"
+    word: true
+  - label: mathematical double-struck capital w
+    replace: "\U0001D54E"
+    trigger: ":BbbW:"
+    word: true
+  - label: mathematical double-struck capital x
+    replace: "\U0001D54F"
+    trigger: ":BbbX:"
+    word: true
+  - label: mathematical double-struck capital y
+    replace: "\U0001D550"
+    trigger: ":BbbY:"
+    word: true
+  - label: /bbb z, open face z
+    replace: "\u2124"
+    trigger: ":BbbZ:"
+    word: true
+  - label: mathematical double-struck small a
+    replace: "\U0001D552"
+    trigger: ":Bbba:"
+    word: true
+  - label: mathematical double-struck small b
+    replace: "\U0001D553"
+    trigger: ":Bbbb:"
+    word: true
+  - label: mathematical double-struck small c
+    replace: "\U0001D554"
+    trigger: ":Bbbc:"
+    word: true
+  - label: mathematical double-struck small d
+    replace: "\U0001D555"
+    trigger: ":Bbbd:"
+    word: true
+  - label: mathematical double-struck small e
+    replace: "\U0001D556"
+    trigger: ":Bbbe:"
+    word: true
+  - label: mathematical double-struck digit 8
+    replace: "\U0001D7E0"
+    trigger: ":Bbbeight:"
+    word: true
+  - label: mathematical double-struck small f
+    replace: "\U0001D557"
+    trigger: ":Bbbf:"
+    word: true
+  - label: mathematical double-struck digit 5
+    replace: "\U0001D7DD"
+    trigger: ":Bbbfive:"
+    word: true
+  - label: mathematical double-struck digit 4
+    replace: "\U0001D7DC"
+    trigger: ":Bbbfour:"
+    word: true
+  - label: mathematical double-struck small g
+    replace: "\U0001D558"
+    trigger: ":Bbbg:"
+    word: true
+  - label: double-struck small gamma
+    replace: "\u213D"
+    trigger: ":Bbbgamma:"
+    word: true
+  - label: mathematical double-struck small h
+    replace: "\U0001D559"
+    trigger: ":Bbbh:"
+    word: true
+  - label: mathematical double-struck small i
+    replace: "\U0001D55A"
+    trigger: ":Bbbi:"
+    word: true
+  - label: mathematical double-struck small j
+    replace: "\U0001D55B"
+    trigger: ":Bbbj:"
+    word: true
+  - label: mathematical double-struck small k
+    replace: "\U0001D55C"
+    trigger: ":Bbbk:"
+    word: true
+  - label: mathematical double-struck small l
+    replace: "\U0001D55D"
+    trigger: ":Bbbl:"
+    word: true
+  - label: mathematical double-struck small m
+    replace: "\U0001D55E"
+    trigger: ":Bbbm:"
+    word: true
+  - label: mathematical double-struck small n
+    replace: "\U0001D55F"
+    trigger: ":Bbbn:"
+    word: true
+  - label: mathematical double-struck digit 9
+    replace: "\U0001D7E1"
+    trigger: ":Bbbnine:"
+    word: true
+  - label: mathematical double-struck small o
+    replace: "\U0001D560"
+    trigger: ":Bbbo:"
+    word: true
+  - label: mathematical double-struck digit 1
+    replace: "\U0001D7D9"
+    trigger: ":Bbbone:"
+    word: true
+  - label: mathematical double-struck small p
+    replace: "\U0001D561"
+    trigger: ":Bbbp:"
+    word: true
+  - label: double-struck small pi
+    replace: "\u213C"
+    trigger: ":Bbbpi:"
+    word: true
+  - label: mathematical double-struck small q
+    replace: "\U0001D562"
+    trigger: ":Bbbq:"
+    word: true
+  - label: mathematical double-struck small r
+    replace: "\U0001D563"
+    trigger: ":Bbbr:"
+    word: true
+  - label: mathematical double-struck small s
+    replace: "\U0001D564"
+    trigger: ":Bbbs:"
+    word: true
+  - label: mathematical double-struck digit 7
+    replace: "\U0001D7DF"
+    trigger: ":Bbbseven:"
+    word: true
+  - label: mathematical double-struck digit 6
+    replace: "\U0001D7DE"
+    trigger: ":Bbbsix:"
+    word: true
+  - label: double-struck n-ary summation
+    replace: "\u2140"
+    trigger: ":Bbbsum:"
+    word: true
+  - label: mathematical double-struck small t
+    replace: "\U0001D565"
+    trigger: ":Bbbt:"
+    word: true
+  - label: mathematical double-struck digit 3
+    replace: "\U0001D7DB"
+    trigger: ":Bbbthree:"
+    word: true
+  - label: mathematical double-struck digit 2
+    replace: "\U0001D7DA"
+    trigger: ":Bbbtwo:"
+    word: true
+  - label: mathematical double-struck small u
+    replace: "\U0001D566"
+    trigger: ":Bbbu:"
+    word: true
+  - label: mathematical double-struck small v
+    replace: "\U0001D567"
+    trigger: ":Bbbv:"
+    word: true
+  - label: mathematical double-struck small w
+    replace: "\U0001D568"
+    trigger: ":Bbbw:"
+    word: true
+  - label: mathematical double-struck small x
+    replace: "\U0001D569"
+    trigger: ":Bbbx:"
+    word: true
+  - label: mathematical double-struck small y
+    replace: "\U0001D56A"
+    trigger: ":Bbby:"
+    word: true
+  - label: mathematical double-struck small z
+    replace: "\U0001D56B"
+    trigger: ":Bbbz:"
+    word: true
+  - label: mathematical double-struck digit 0
+    replace: "\U0001D7D8"
+    trigger: ":Bbbzero:"
+    word: true

@@ -1,0 +1,129 @@
+matches:
+  # === COMMON MATH SYMBOLS ===
+  - label: "Angle (∠)"
+    replace: "\u2220"
+    trigger: ":angle:"
+    word: true
+
+  - label: "Measured angle (∡)"
+    replace: "\u2221"
+    trigger: ":measuredangle:"
+    word: true
+
+  - label: "Spherical angle (∢)"
+    replace: "\u2222"
+    trigger: ":sphericalangle:"
+    word: true
+
+  - label: "Prime or minute (′)"
+    replace: "\u2032"
+    trigger: ":prime:"
+    word: true
+
+  - label: "Double prime or second (″)"
+    replace: "\u2033"
+    trigger: ":dprime:"
+    word: true
+
+  - label: "Triple prime (‴)"
+    replace: "\u2034"
+    trigger: ":trprime:"
+    word: true
+
+  - label: "Reverse prime (‵)"
+    replace: "\u2035"
+    trigger: ":backprime:"
+    word: true
+
+  - label: "Not sign (¬)"
+    replace: "\u00AC"
+    trigger: ":neg:"
+    word: true
+
+  - label: "Check mark (✓)"
+    replace: "\u2713"
+    trigger: ":checkmark:"
+    word: true
+
+  - label: "Dagger (†)"
+    replace: "\u2020"
+    trigger: ":dagger:"
+    word: true
+
+  - label: "Double dagger (‡)"
+    replace: "\u2021"
+    trigger: ":ddagger:"
+    word: true
+
+  - label: "Copyright (©)"
+    replace: "\u00A9"
+    trigger: ":copyright:"
+    word: true
+
+  - label: "Registered (®)"
+    replace: "\u00AE"
+    trigger: ":registered:"
+    word: true
+
+  # === MUSIC NOTATION ===
+  - label: "Sharp (♯)"
+    replace: "\u266F"
+    trigger: ":sharp:"
+    word: true
+
+  - label: "Flat (♭)"
+    replace: "\u266D"
+    trigger: ":flat:"
+    word: true
+
+  - label: "Natural (♮)"
+    replace: "\u266E"
+    trigger: ":natural:"
+    word: true
+
+  # === MATH CONSTANTS & FUNCTIONS ===
+  - label: "Cursive small l / ell (ℓ)"
+    replace: "\u2113"
+    trigger: ":ell:"
+    word: true
+
+  - label: "Weierstrass p (℘)"
+    replace: "\u2118"
+    trigger: ":wp:"
+    word: true
+
+  - label: "Real part (ℜ)"
+    replace: "\u211C"
+    trigger: ":Re:"
+    word: true
+
+  - label: "Imaginary part (ℑ)"
+    replace: "\u2111"
+    trigger: ":Im:"
+    word: true
+
+  - label: "Angstrom capital (Å)"
+    replace: "\u212B"
+    trigger: ":Angstrom:"
+    word: true
+
+  # === HEBREW LETTERS (used in math) ===
+  - label: "Aleph, hebrew (ℵ)"
+    replace: "\u2135"
+    trigger: ":aleph:"
+    word: true
+
+  - label: "Beth, hebrew (ℶ)"
+    replace: "\u2136"
+    trigger: ":beth:"
+    word: true
+
+  - label: "Gimel, hebrew (ℷ)"
+    replace: "\u2137"
+    trigger: ":gimel:"
+    word: true
+
+  - label: "Daleth, hebrew (ℸ)"
+    replace: "\u2138"
+    trigger: ":daleth:"
+    word: true

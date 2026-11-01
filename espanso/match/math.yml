@@ -1,9 +1,5 @@
 matches:
   # MATH SYMBOLS
-  - trigger: ":cdot:"
-    word: true
-    label: "Dot product/multiplication (⋅)"
-    replace: "⋅"
   - trigger: ":bullet:"
     word: true
     label: "Bullet dot (•)"
