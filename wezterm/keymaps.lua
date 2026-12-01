@@ -30,30 +30,6 @@ function M.apply_keymap(config)
 		{ mods = "SUPER", key = "F", action = act.QuickSelect },
 		{ mods = "LEADER", key = "v", action = act.SplitHorizontal({ domain = "CurrentPaneDomain" }) },
 		{ mods = "LEADER", key = "h", action = act.SplitVertical({ domain = "CurrentPaneDomain" }) },
-		{
-			mods = "CTRL|SHIFT",
-			key = "O",
-			action = wezterm.action_callback(function(window, _)
-				local tab_info = window:mux_window():tabs_with_info()
-				local dic = {}
-				for _, value in ipairs(tab_info) do
-					if value.is_active then
-						dic["current"] = value.index
-					end
-				end
-				local last_id = tab_info[#tab_info].index
-				dic["last"] = last_id
-				window:toast_notification(
-					"",
-					"Last : " .. dic["last"] .. "\n" .. "Current : " .. dic["current"],
-					nil,
-					4000
-				)
-				local newtab, newpane, _ = window:mux_window():spawn_tab({})
-				newtab:activate()
-				window:perform_action(wezterm.action.MoveTab(dic["current"]), newpane)
-			end),
-		},
 	}
 	for i = 1, 9 do
 		table.insert(config.keys, {
@@ -77,6 +53,54 @@ function M.apply_keymap(config)
 			{ key = "r", action = wezterm.action.RotatePanes("Clockwise") },
 			{ key = "q", action = wezterm.action.PopKeyTable },
 			{ key = "Enter", action = wezterm.action.PopKeyTable },
+		},
+		copy_mode = {
+			-- SEARCH TRIGGERS
+			{ key = "/", mods = "NONE", action = act.Search({ CaseInSensitiveString = "" }) },
+			{ key = "?", mods = "NONE", action = act.Search({ CaseInSensitiveString = "" }) },
+			{ key = "Enter", mods = "NONE", action = act.CopyMode("AcceptPattern") },
+			{ key = "n", mods = "CTRL", action = act.CopyMode("NextMatch") },
+			{ key = "N", mods = "CTRL", action = act.CopyMode("PriorMatch") },
+
+			-- NAVIGATION & SELECTION
+			{ key = "Escape", mods = "NONE", action = act.CopyMode("Close") },
+			{ key = "Space", mods = "NONE", action = act.CopyMode({ SetSelectionMode = "Cell" }) },
+			{ key = "$", mods = "NONE", action = act.CopyMode("MoveToEndOfLineContent") },
+			{ key = "0", mods = "NONE", action = act.CopyMode("MoveToStartOfLine") },
+			{ key = "F", mods = "NONE", action = act.CopyMode({ JumpBackward = { prev_char = false } }) },
+			{ key = "G", mods = "NONE", action = act.CopyMode("MoveToScrollbackBottom") },
+			{ key = "z", mods = "NONE", action = act.CopyMode("MoveToViewportMiddle") },
+			{ key = "O", mods = "NONE", action = act.CopyMode("MoveToSelectionOtherEndHoriz") },
+			{ key = "o", mods = "NONE", action = act.CopyMode("MoveToSelectionOtherEnd") },
+			{ key = "T", mods = "NONE", action = act.CopyMode({ JumpBackward = { prev_char = true } }) },
+			{ key = "V", mods = "NONE", action = act.CopyMode({ SetSelectionMode = "Line" }) },
+			{ key = "b", mods = "NONE", action = act.CopyMode("MoveBackwardWord") },
+			{ key = "d", mods = "CTRL", action = act.CopyMode({ MoveByPage = 0.5 }) },
+			{ key = "e", mods = "NONE", action = act.CopyMode("MoveForwardWordEnd") },
+			{ key = "f", mods = "NONE", action = act.CopyMode({ JumpForward = { prev_char = false } }) },
+			{ key = "g", mods = "NONE", action = act.CopyMode("MoveToScrollbackTop") },
+			{ key = "h", mods = "NONE", action = act.CopyMode("MoveLeft") },
+			{ key = "j", mods = "NONE", action = act.CopyMode("MoveDown") },
+			{ key = "k", mods = "NONE", action = act.CopyMode("MoveUp") },
+			{ key = "l", mods = "NONE", action = act.CopyMode("MoveRight") },
+			{ key = "q", mods = "NONE", action = act.CopyMode("Close") },
+			{ key = "t", mods = "NONE", action = act.CopyMode({ JumpForward = { prev_char = true } }) },
+			{ key = "u", mods = "CTRL", action = act.CopyMode({ MoveByPage = -0.5 }) },
+			{ key = "v", mods = "NONE", action = act.CopyMode({ SetSelectionMode = "Cell" }) },
+			{ key = "v", mods = "CTRL", action = act.CopyMode({ SetSelectionMode = "Block" }) },
+			{ key = "w", mods = "NONE", action = act.CopyMode("MoveForwardWord") },
+			{
+				key = "y",
+				mods = "NONE",
+				action = act.Multiple({
+					act.CopyTo("ClipboardAndPrimarySelection"),
+					act.CopyMode("MoveToScrollbackBottom"),
+					act.CopyMode("Close"),
+				}),
+			},
+			{ key = "LeftArrow", mods = "NONE", action = act.CopyMode("MoveLeft") },
+			{ key = "UpArrow", mods = "NONE", action = act.CopyMode("MoveUp") },
+			{ key = "DownArrow", mods = "NONE", action = act.CopyMode("MoveDown") },
 		},
 	}
 end
