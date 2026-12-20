@@ -3,3 +3,4 @@
 paths.sh
 zsh/completions
 wezterm/ssh.lua
+nix/home-manager/result
